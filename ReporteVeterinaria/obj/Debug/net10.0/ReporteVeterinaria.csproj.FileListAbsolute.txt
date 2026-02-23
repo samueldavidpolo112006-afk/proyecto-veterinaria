@@ -1,0 +1,15 @@
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/bin/Debug/net10.0/ReporteVeterinaria
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/bin/Debug/net10.0/ReporteVeterinaria.deps.json
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/bin/Debug/net10.0/ReporteVeterinaria.runtimeconfig.json
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/bin/Debug/net10.0/ReporteVeterinaria.dll
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/bin/Debug/net10.0/ReporteVeterinaria.pdb
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/obj/Debug/net10.0/ReporteVeterinaria.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/obj/Debug/net10.0/ReporteVeterinaria.AssemblyInfoInputs.cache
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/obj/Debug/net10.0/ReporteVeterinaria.AssemblyInfo.cs
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/obj/Debug/net10.0/ReporteVeterinaria.csproj.CoreCompileInputs.cache
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/obj/Debug/net10.0/ReporteVeterinaria.sourcelink.json
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/obj/Debug/net10.0/ReporteVeterinaria.dll
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/obj/Debug/net10.0/refint/ReporteVeterinaria.dll
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/obj/Debug/net10.0/ReporteVeterinaria.pdb
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/obj/Debug/net10.0/ReporteVeterinaria.genruntimeconfig.cache
+/workspaces/proyecto-veterinaria/ReporteVeterinaria/obj/Debug/net10.0/ref/ReporteVeterinaria.dll
